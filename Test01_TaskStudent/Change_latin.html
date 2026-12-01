@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Изменяем кириллицу на латиницу по клику</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <h1>Изменяем кириллицу на латиницу по клику</h1>
+
+    <nav>
+      <ul>
+        <li><a href="DOM_JS.html">Считываем информацию из DOM</a></li>
+        <li><a href="Change_latin.html">Изменение кириллицы по клику</a></li>
+        <li>
+          <a href="Algorithmic_task.html">Решение алгоритмической задачи</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="passport">
+      <!-- Вторая страница -->
+      <div class="page">
+        <h2>Паспорт</h2>
+
+        <p>
+          Фамилия:
+          <span id="surname" onclick="changeSurname()">Иванова</span>
+        </p>
+
+        <p>
+          Имя:
+          <span id="name" onclick="changeName()">Екатерина</span>
+        </p>
+
+        <p>
+          Отчество:
+          <span id="thirdname" onclick="changeThirdName()">Александровна</span>
+        </p>
+
+        <p>
+          Год рождения:
+          <span id="year" onclick="changeYear()">2004</span>
+        </p>
+      </div>
+
+      <!-- Третья страница -->
+      <div class="page">
+        <h2>Дополнительные данные</h2>
+
+        <p>Место рождения: <span>Калининград</span></p>
+
+        <p>Дата выдачи: <span>15.05.2024</span></p>
+
+        <p>Место выдачи: <span>Отдел МВД России</span></p>
+      </div>
+    </div>
+
+    <script src="Change.js"></script>
+  </body>
+</html>

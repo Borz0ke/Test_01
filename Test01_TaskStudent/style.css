@@ -1,0 +1,15 @@
+p span {
+    font-weight: bold;
+}
+
+#surname,
+#name,
+#thirdname{
+    cursor: pointer;
+}
+
+#surname:hover,
+#name:hover,
+#thirdname:hover{
+    color: blue;
+}
