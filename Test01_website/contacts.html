@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Контактные данные</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="breeds.html">Породы</a>
+      <a href="care.html">Уход</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+    <h1>Контакты</h1>
+    <h2>Контактные данные</h2>
+
+    <p>Если вы хотите узнать о породе больше - заполните конкактную форму.</p>
+
+    <form action="https://httpbin.org/post" method="post">
+      <p>
+        Фамилия:<br />
+        <input type="text" name="surname" required />
+      </p>
+
+      <p>
+        Имя:<br />
+        <input type="text" name="name" required />
+      </p>
+
+      <p>
+        Группа:<br />
+        <input type="text" name="group" required />
+      </p>
+
+      <p>
+        Мобильный телефон:<br />
+        <input type="tel" name="phone" required />
+      </p>
+
+      <p>
+        Электронная почта:<br />
+        <input type="email" name="email" required />
+      </p>
+
+      <p>
+        Дата отправки:<br />
+        <input type="date" name="send_date" />
+      </p>
+
+      <input type="submit" value="Отправить" />
+    </form>
+    <h2>Отзыв о породе борзых</h2>
+
+    <form action="https://httpbin.org/post" method="post">
+      <input type="hidden" name="site_section" value="borzoi_review" />
+
+      <p>
+        Ваше имя:<br />
+        <input type="text" name="owner_name" required />
+      </p>
+
+      <p>
+        Возраст собаки:<br />
+        <input type="number" name="dog_age" min="0" max="20" />
+      </p>
+
+      <p>Пол собаки:</p>
+
+      <input type="radio" name="dog_gender" value="male" checked />
+      Муж
+
+      <input type="radio" name="dog_gender" value="female" />
+      Жен
+
+      <p>Что вам нравится в породе?</p>
+
+      <input type="checkbox" name="qualities" value="beauty" />
+      Красота<br />
+
+      <input type="checkbox" name="qualities" value="speed" />
+      Скорость<br />
+
+      <input type="checkbox" name="qualities" value="character" />
+      Характер<br />
+
+      <input type="checkbox" name="qualities" value="intelligence" />
+      Интеллект
+
+      <p>
+        Дата приобретения собаки:<br />
+        <input type="date" name="purchase_date" />
+      </p>
+
+      <p>
+        Код владельца:<br />
+        <input type="password" name="owner_code" />
+      </p>
+
+      <p>
+        Отзыв:<br />
+        <input
+          type="text"
+          name="review"
+          value="Борзая — замечательная собака!"
+        />
+      </p>
+
+      <input type="submit" value="Отправить отзыв" />
+    </form>
+
+    <p>Комментарии и пожелания:</p>
+
+    <textarea
+      name="comments"
+      rows="6"
+      cols="50"
+      placeholder="Введите ваш комментарий или пожелание к сайту"
+    ></textarea>
+
+    <img src="images/table_bg_krita_half.jpg" alt="Задний фон">
+  </body>
+</html>
