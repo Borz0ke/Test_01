@@ -1,0 +1,162 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  margin: 20px 0;
+}
+
+nav a {
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.active {
+  font-weight: bold;
+  color: darkred;
+}
+
+.care-table {
+  width: 90%;
+  margin: 30px auto;
+
+  /* Картинка на заднем фоне таблицы */
+  background-image: url("/images/table_bg_krita.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-spacing: 0;
+}
+
+.care-table th,
+.care-table td {
+  border: 2px solid rgb(20, 18, 34);
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.care-table th {
+  background-color: rgba(223, 223, 223, 0.9);
+}
+
+.care-table td:first-child {
+  width: 15%;
+  text-align: center;
+  font-weight: bold;
+}
+
+.care-table td:nth-child(2) {
+  width: 50%;
+}
+
+.care-table td:nth-child(3) {
+  width: 35%;
+  text-align: center;
+}
+
+.care-table img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.photo-gallery {
+    text-align: center;
+}
+
+.photos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos img {
+  width: auto;
+  height: 400px;
+}
+
+.photo-caption {
+  margin-top: 10px;
+  margin-bottom: 100px;
+  font-size: 18px;
+  font-style: normal;
+  text-align: center;
+}
+
+.photos2 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos2 img {
+  width: auto;
+  height: 280px;
+}
+
+.photos3 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos3 img {
+  width: auto;
+  height: 330px;
+}
+
+.photos4 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos4 img {
+  width: auto;
+  height: 310px;
+}
+
+.photos5 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos5 img {
+  width: auto;
+  height: 400px;
+}
+
+.photos6 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos6 img {
+  width: auto;
+  height: 430px;
+}
+
+.photos7 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photos7 img {
+  width: auto;
+  height: 430px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    resize: vertical;
+}
